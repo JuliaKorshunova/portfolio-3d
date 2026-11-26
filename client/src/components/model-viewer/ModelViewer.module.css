@@ -1,0 +1,59 @@
+.wrap {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: linear-gradient(135deg, #2d2d2d 0%, #3d3d3d 50%, #252525 100%);
+}
+
+.canvas {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #1e3a6e 0%, #2d5099 50%, #1a2f5e 100%);
+}
+
+.canvas canvas {
+  cursor: grab;
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.canvas canvas:active { cursor: grabbing; }
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: linear-gradient(135deg, #1e3a6e 0%, #2d5099 50%, #1a2f5e 100%);
+  color: white;
+}
+
+.spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid rgba(255, 255, 255, 0.2);
+  border-top: 3px solid white;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.errorOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #1e3a6e 0%, #2d5099 50%, #1a2f5e 100%);
+}
+
+.errorIcon { font-size: 32px; }
+.errorText { font-size: 14px; color: #fca5a5; }

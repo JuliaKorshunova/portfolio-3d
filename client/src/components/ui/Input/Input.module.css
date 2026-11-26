@@ -1,0 +1,42 @@
+.field { display: flex; flex-direction: column; }
+
+.label {
+  font-size:     13px;
+  font-weight:   500;
+  color:         var(--color-text);
+  margin-bottom: 6px;
+}
+
+.required { color: var(--color-danger); }
+
+.inputWrap { position: relative; display: flex; align-items: center; }
+
+.input {
+  width:         100%;
+  padding:       10px 14px;
+  border:        1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size:     14px;
+  color:         var(--color-text);
+  background:    white;
+  outline:       none;
+  font-family:   inherit;
+  box-sizing:    border-box;
+}
+.input:focus      { border-color: var(--color-primary);  }
+.inputError       { border-color: var(--color-danger) !important; }
+.inputError:focus { box-shadow: 0 0 0 3px rgba(220,38,38,0.08); }
+
+.eyeBtn {
+  position:    absolute;
+  right:       12px;
+  background:  none;
+  border:      none;
+  cursor:      pointer;
+  font-size:   16px;
+  color:       var(--color-text-muted);
+  padding:     0;
+  line-height: 1;
+}
+
+.error { font-size: 12px; color: var(--color-danger); margin-top: 4px; }

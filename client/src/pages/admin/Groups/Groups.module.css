@@ -1,0 +1,382 @@
+.header {
+  margin-bottom: 28px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* Левая карточка с группами */
+.groupCard {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+.groupCardHeader {
+  padding: 16px 20px;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+  font-weight: 600;
+  font-size: 14px;
+  color: #1e293b;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.groupCardHeader svg {
+  width: 20px;
+  height: 20px;
+  color: #3b82f6;
+}
+
+.groupList {
+  padding: 8px;
+}
+
+.groupItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: #334155;
+  text-align: left;
+}
+
+.groupItem:hover {
+  background: #f1f5f9;
+}
+
+.groupItem.active {
+  background: #eff6ff;
+  color: #3b82f6;
+}
+
+.groupName {
+  flex: 1;
+}
+
+.groupItem svg {
+  width: 16px;
+  height: 16px;
+  color: #94a3b8;
+}
+
+.groupItem.active svg {
+  color: #3b82f6;
+}
+
+/* Правая карточка */
+.discCard {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+.discCardHeader {
+  padding: 18px 24px;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.discCardTitle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.discCardTitle svg {
+  width: 22px;
+  height: 22px;
+  color: #3b82f6;
+}
+
+.discCardTitle h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f172a;
+  margin: 0 0 2px 0;
+}
+
+.discCardSubtitle {
+  font-size: 13px;
+  color: #64748b;
+  margin: 0;
+}
+
+.discCardBadge {
+  background: #e2e8f0;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+/* Список дисциплин */
+.discBody {
+  padding: 0;
+}
+
+.discList {
+  display: flex;
+  flex-direction: column;
+}
+
+.discItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.discItem:last-child {
+  border-bottom: none;
+}
+
+.discItemContent {
+  flex: 1;
+}
+
+.discItemTitle {
+  font-size: 15px;
+  font-weight: 500;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.discItemTeacher {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Кнопка "Удалить" — иконка корзины как везде */
+.removeBtn {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  color: var(--color-text-muted);
+  transition: all var(--transition);
+  flex-shrink: 0;
+}
+
+.removeBtn:hover {
+  color: var(--color-danger);
+  border-color: var(--color-danger);
+  background: var(--color-danger-light);
+}
+
+/* Панель добавления */
+.addPanel {
+  padding: 18px 24px;
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+}
+
+.addPanelTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.addPanelTitle svg {
+  width: 16px;
+  height: 16px;
+  color: #3b82f6;
+}
+
+.addRow {
+  display: flex;
+  gap: 12px;
+}
+
+.addSelect {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #1e293b;
+  background: white;
+  outline: none;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+.addSelect:focus {
+  border-color: #3b82f6;
+}
+
+/* Кнопка "Добавить" — как везде */
+.addBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 20px;
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background var(--transition);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.addBtn:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+}
+
+.addBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Сообщение "Все дисциплины уже добавлены" */
+.noAvailable {
+  text-align: center;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #e0f2fe;
+  color: #0284c7;
+  border: 1px solid #bae6fd;
+}
+
+.noAvailable p {
+  margin: 0;
+}
+
+/* Пустое состояние */
+.empty {
+  text-align: center;
+  padding: 50px 24px;
+}
+
+.emptyIcon {
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.emptyIcon svg {
+  width: 56px;
+  height: 56px;
+  color: #cbd5e1;
+}
+
+.empty h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 6px;
+}
+
+.empty p {
+  font-size: 13px;
+  color: #94a3b8;
+  margin: 0;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .discCardHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .addRow {
+    flex-direction: column;
+  }
+
+  .addBtn {
+    justify-content: center;
+  }
+}
+
+/* Сообщение "Все дисциплины уже добавлены" — компактное с круглой зелёной иконкой */
+.allAddedMessage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 16px;
+  background: #ecfdf5;
+  border-radius: 12px;
+  border: 1px solid #a7f3d0;
+}
+
+.allAddedMessage svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  stroke: #10b981;
+}
+
+.allAddedMessage p {
+  margin: 0;
+  font-size: 13px;
+  color: #065f46;
+}
+
+@media (max-width: 1024px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .groupCard {
+    order: 2;
+  }
+
+  .discCard {
+    order: 1;
+  }
+}

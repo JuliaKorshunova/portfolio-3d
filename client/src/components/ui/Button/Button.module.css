@@ -1,0 +1,72 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: var(--radius-md);
+  font-weight: 500;
+  border: none;
+  transition: background var(--transition), opacity var(--transition);
+  white-space: nowrap;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* Размеры */
+.sm { 
+  height: 32px;
+  padding: 0 12px; 
+  font-size: 12px; 
+}
+
+.md {
+  height: 40px;
+  padding: 0 24px;
+  font-size: 14px;
+}
+
+.lg { 
+  height: 48px;
+  padding: 0 32px; 
+  font-size: 15px; 
+}
+
+/* Если нет размера, используем md (40px) */
+.btn:not(.sm):not(.lg):not(.icon) {
+  height: 40px;
+  padding: 0 24px;
+  font-size: 14px;
+}
+
+/* Варианты */
+.primary  { background: var(--color-primary); color: #fff; }
+.primary:hover:not(:disabled)   { background: var(--color-primary-hover); }
+
+.secondary { background: var(--color-surface); color: var(--color-text); border: 1px solid var(--color-border); }
+.secondary:hover:not(:disabled) { background: var(--color-bg); }
+
+.danger   { background: var(--color-danger); color: #fff; }
+.danger:hover:not(:disabled)    { background: #b91c1c; }
+
+.ghost    { background: transparent; color: var(--color-text-muted); }
+.ghost:hover:not(:disabled)     { background: var(--color-bg); }
+
+/* Иконка */
+.icon { 
+  padding: 0; 
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm); 
+}
+
+.icon.sm {
+  width: 28px;
+  height: 28px;
+}
+
+.icon.lg {
+  width: 40px;
+  height: 40px;
+}

@@ -1,0 +1,475 @@
+.breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  color: var(--color-text-muted);
+  font-size: 14px;
+  cursor: pointer;
+  padding: 8px 0;
+  margin-bottom: 16px;
+  transition: color var(--transition);
+  white-space: nowrap;
+}
+
+.breadcrumb svg {
+  width: 18px;
+  height: 18px;
+}
+
+.breadcrumb:hover {
+  color: var(--color-primary);
+}
+
+.title { 
+  font-size: 22px; 
+  font-weight: 700; 
+  margin-bottom: 24px; 
+  color: var(--color-text); 
+}
+
+/* Контейнер для сообщений - такой же ширины, как карточка */
+.alertWrapper {
+  max-width: 580px;
+  min-width: 280px;
+  width: 100%;
+  margin-bottom: 16px;
+  box-sizing: border-box;
+}
+
+/* Стили для Alert внутри обертки */
+.alertWrapper :global(.alert-success),
+.alertWrapper :global(.alert-error) {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  text-align: left;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  max-width: 580px;
+  min-width: 280px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.field { 
+  margin-bottom: 18px; 
+}
+
+.fieldLabel {
+  font-size: 13px;
+  color: var(--color-text);
+  margin-bottom: 6px;
+  font-weight: 500;
+  display: block;
+}
+
+.required { 
+  color: var(--color-danger); 
+}
+
+.input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  color: var(--color-text);
+  background: white;
+  outline: none;
+  font-family: inherit;
+  transition: border-color var(--transition);
+  box-sizing: border-box;
+  height: 40px;
+}
+
+.input:focus { 
+  border-color: var(--color-primary);  
+}
+
+.inputError { 
+  border-color: var(--color-danger) !important; 
+}
+
+.select {
+  width: 100%;
+  padding: 0 36px 0 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  color: var(--color-text);
+  background: white;
+  outline: none;
+  font-family: inherit;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748B' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  cursor: pointer;
+  transition: border-color var(--transition);
+  box-sizing: border-box;
+  height: 40px;
+}
+
+.select:focus { 
+  border-color: var(--color-primary); 
+}
+
+.errorMsg { 
+  font-size: 12px; 
+  color: var(--color-danger); 
+  margin-top: 4px; 
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.discList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 180px;
+  overflow-y: auto;
+  padding: 4px 0;
+}
+
+.discItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  color: var(--color-text);
+}
+
+.discItem input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-border);
+}
+
+.extraBlock {
+  background: var(--color-primary-light);
+  padding: 16px;
+  border-radius: var(--radius-md);
+  margin-bottom: 20px;
+}
+
+.extraTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+}
+
+.courseDisabled {
+  background-color: #f3f4f6 !important;
+  color: #374151 !important;
+  cursor: default;
+  height: 40px;
+}
+
+.courseDisabled:focus {
+  border-color: var(--color-border) !important;
+  box-shadow: none !important;
+}
+
+/* Кнопки в действиях */
+.actions button {
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Блок смены пароля */
+.passwordBlock {
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  border: 1px solid var(--color-border);
+}
+
+.passwordHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.passwordTitle {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--color-text);
+}
+
+.passwordHint {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  margin-left: auto;
+}
+
+/* Стили для полей ввода пароля */
+.passwordBlock .input {
+  font-family: monospace;
+  letter-spacing: 1px;
+}
+
+/* ========= АДАПТИВНЫЕ БРЕЙКПОИНТЫ ========= */
+
+/* Ноутбук с разрешением от 1024 до 1280 пикселей */
+@media (max-width: 1280px) {
+  .card, .alertWrapper { 
+    max-width: 520px;
+    min-width: 260px;
+  }
+}
+
+/* Планшет с разрешением от 768 до 1024 пикселей */
+@media (max-width: 1024px) {
+  .card, .alertWrapper { 
+    max-width: 100%;
+    min-width: 280px;
+    width: 100%;
+  }
+}
+
+/* Мобильные устройства с разрешением до 768 пикселей */
+@media (max-width: 768px) {
+  .breadcrumb {
+    margin-bottom: 12px;
+    font-size: 13px;
+  }
+  
+  .breadcrumb svg {
+    width: 16px;
+    height: 16px;
+  }
+  
+  .title {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  
+  /* Адаптив для контейнера сообщений на мобилке */
+  .alertWrapper {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 12px;
+  }
+  
+  .alertWrapper :global(.alert-success),
+  .alertWrapper :global(.alert-error) {
+    padding: 10px 12px;
+    font-size: 13px;
+    gap: 6px;
+  }
+  
+  .alertWrapper svg {
+    width: 16px;
+    height: 16px;
+  }
+  
+  .card {
+    padding: 20px;
+    min-width: 0;
+    width: 100%;
+  }
+  
+  .grid2 {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .field {
+    margin-bottom: 14px;
+  }
+  
+  .fieldLabel {
+    font-size: 12px;
+  }
+  
+  .input, .select, .courseDisabled {
+    height: 38px;
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+  
+  .select {
+    padding: 0 32px 0 12px;
+    background-position: right 10px center;
+  }
+  
+  .extraBlock {
+    padding: 12px;
+    margin-bottom: 16px;
+  }
+  
+  .extraTitle {
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
+  
+  .discItem {
+    font-size: 13px;
+  }
+  
+  .actions {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 16px;
+  }
+  
+  .actions button {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .errorMsg {
+    font-size: 11px;
+  }
+
+  /* Адаптив для блока смены пароля на планшете */
+  .passwordBlock {
+    padding: 12px 16px;
+    margin-bottom: 16px;
+  }
+
+  .passwordHeader {
+    gap: 6px;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    flex-wrap: wrap;
+  }
+
+  .passwordTitle {
+    font-size: 13px;
+  }
+
+  .passwordHint {
+    font-size: 10px;
+    margin-left: 0;
+    width: 100%;
+    margin-top: 4px;
+  }
+
+  .passwordBlock .input {
+    font-size: 13px;
+    letter-spacing: normal;
+    height: 38px;
+  }
+}
+
+/* Очень узкие мобильные (до 480px) */
+@media (max-width: 480px) {
+  .card {
+    padding: 16px;
+  }
+  
+  .alertWrapper :global(.alert-success),
+  .alertWrapper :global(.alert-error) {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+  
+  .alertWrapper svg {
+    width: 14px;
+    height: 14px;
+  }
+  
+  .title {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+  
+  .input, .select, .courseDisabled {
+    height: 36px;
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+  
+  .field {
+    margin-bottom: 12px;
+  }
+  
+  .fieldLabel {
+    font-size: 11px;
+    margin-bottom: 4px;
+  }
+  
+  .extraBlock {
+    padding: 10px;
+  }
+  
+  .extraTitle {
+    font-size: 11px;
+  }
+  
+  .discItem {
+    font-size: 12px;
+    gap: 6px;
+  }
+  
+  .actions {
+    gap: 8px;
+    margin-top: 16px;
+    padding-top: 12px;
+  }
+
+  /* Адаптив для блока смены пароля на мобильных */
+  .passwordBlock {
+    padding: 10px 12px;
+    margin-bottom: 14px;
+  }
+
+  .passwordHeader {
+    gap: 4px;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+  }
+
+  .passwordTitle {
+    font-size: 12px;
+  }
+
+  .passwordHint {
+    font-size: 9px;
+    margin-top: 2px;
+  }
+
+  .passwordBlock .input {
+    font-size: 12px;
+    height: 36px;
+    padding: 6px 10px;
+  }
+}

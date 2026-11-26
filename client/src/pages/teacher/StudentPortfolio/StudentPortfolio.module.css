@@ -1,0 +1,204 @@
+/* Хлебные крошки для навигации */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  margin-bottom: 20px;
+  width: fit-content;
+  background: none;
+  border: none;
+  font-family: inherit;
+}
+
+/* Ховер для хлебных крошек */
+.breadcrumb:hover {
+  color: var(--color-primary);
+}
+
+/* Шапка страницы портфолио студента */
+.header {
+  margin-bottom: 24px;
+}
+
+/* Заголовок страницы (имя студента) */
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+/* Подзаголовок с дополнительной информацией */
+.subtitle {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+/* Панель инструментов (поиск, фильтры) */
+.toolbar {
+  margin-bottom: 24px;
+}
+
+/* Обёртка поля поиска */
+.searchWrap {
+  position: relative;
+  flex: 1;
+}
+
+/* Иконка поиска внутри поля */
+.searchIcon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-muted);
+  pointer-events: none;
+}
+
+/* Поле ввода поиска */
+.searchInput {
+  width: 100%;
+  padding: 10px 14px 10px 38px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  background: white;
+  outline: none;
+  font-family: inherit;
+  transition: border-color var(--transition);
+}
+
+/* Фокус на поле поиска */
+.searchInput:focus {
+  border-color: var(--color-primary);
+}
+
+/* Кнопка очистки поля поиска (крестик) */
+.clearBtn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-text-muted);
+  padding: 4px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition);
+}
+
+/* Ховер для кнопки очистки */
+.clearBtn:hover {
+  color: var(--color-danger);
+  background: var(--color-danger-light);
+}
+
+/* Сетка карточек: базовая конфигурация на больших экранах — 4 колонки */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color var(--transition);
+}
+
+.card:hover {
+  border-color: var(--color-primary);
+}
+
+.thumb {
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #1e3a6e 0%, #2d5099 50%, #1a2f5e 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.thumbImg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumbPlaceholder {
+  font-size: 48px;
+  opacity: 0.25;
+}
+
+/* Тело карточки с контентом */
+.body {
+  padding: 14px 16px;
+}
+
+/* Заголовок карточки (название работы) */
+.cardTitle {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Разделитель между заголовком и датой */
+.divider {
+  border: none;
+  border-top: 1px solid var(--color-border);
+  margin-bottom: 8px;
+}
+
+/* Дата создания работы */
+.cardDate {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+/* Адаптивность */
+
+/* Ноутбук: при ширине экрана до 1280px показываем 3 колонки */
+@media (max-width: 1280px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+}
+
+/* Планшет: при ширине до 1024px показываем 2 колонки */
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+
+/* Мобильные устройства: при ширине до 768px показываем 1 колонку */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}

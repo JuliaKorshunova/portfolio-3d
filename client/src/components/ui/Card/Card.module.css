@@ -1,0 +1,10 @@
+.card {
+  background:    white;
+  border:        1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow:      hidden;
+}
+
+.padded    { padding: 20px 24px; }
+.hoverable { cursor: pointer; transition: box-shadow var(--transition), transform var(--transition); }
+.hoverable:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }

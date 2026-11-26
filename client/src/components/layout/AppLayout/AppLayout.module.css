@@ -1,0 +1,70 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--color-bg);
+}
+
+/* Основная область контента */
+.main {
+  margin-left: var(--sidebar-width);
+  margin-top: var(--navbar-height);
+  flex: 1;
+  padding: 28px 32px;
+  min-width: 0;
+  max-width: calc(100vw - var(--sidebar-width));
+  box-sizing: border-box;
+}
+
+/* Режим без sidebar */
+.mainFull {
+  margin-left: 0 !important;
+  max-width: 100% !important;
+}
+
+/* Режим без внутренних отступов */
+.mainNoPadding {
+  padding: 0 !important;
+}
+
+/* Затемнение фона */
+.overlay {
+  display: none;
+}
+
+/* Ноутбук (до 1280px)*/
+@media (max-width: 1280px) {
+  .main {
+    padding: 24px 28px;
+  }
+}
+
+/* Планшет (768–1024px) */
+@media (max-width: 1024px) {
+  .main {
+    padding: 20px 24px;
+    max-width: calc(100vw - 190px);
+  }
+}
+
+/* Мобильный (до 768px) */
+@media (max-width: 768px) {
+
+  .layout {
+    flex-direction: column;
+  }
+
+  .main {
+    margin-left: 0;
+    margin-top: var(--navbar-height);
+    max-width: 100%;
+    padding: 16px;
+  }
+
+  .overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 150;
+  }
+}

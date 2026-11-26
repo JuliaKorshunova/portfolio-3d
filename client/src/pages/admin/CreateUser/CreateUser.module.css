@@ -1,0 +1,448 @@
+.breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  color: var(--color-text-muted);
+  font-size: 14px;
+  cursor: pointer;
+  padding: 8px 0;
+  margin-bottom: 16px;
+  transition: color var(--transition);
+  width: fit-content;
+  white-space: nowrap;
+}
+
+.breadcrumb svg {
+  width: 18px;
+  height: 18px;
+}
+
+.breadcrumb:hover {
+  color: var(--color-primary);
+}
+
+.title { 
+  font-size: 22px; 
+  font-weight: 700; 
+  margin-bottom: 24px; 
+  color: var(--color-text); 
+}
+
+/* Контейнер для сообщений — такого же размера, как карточка */
+.alertWrapper {
+  max-width: 580px;
+  min-width: 280px;
+  width: 100%;
+  margin-bottom: 16px;
+  box-sizing: border-box;
+}
+
+.alertSuccess, .alertError {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  text-align: left;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.alertSuccess {
+  background: #DCFCE7;
+  color: #15803D;
+  border: 1px solid #BBF7D0;
+}
+
+.alertError {
+  background: #FEE2E2;
+  color: #B91C1C;
+  border: 1px solid #FECACA;
+}
+
+.alertSuccess svg, .alertError svg {
+  flex-shrink: 0;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  max-width: 580px;
+  min-width: 280px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.field { 
+  margin-bottom: 18px; 
+}
+
+.fieldLabel {
+  font-size: 13px;
+  color: var(--color-text);
+  margin-bottom: 6px;
+  font-weight: 500;
+  display: block;
+}
+
+.required { 
+  color: var(--color-danger); 
+}
+
+.input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  color: var(--color-text);
+  background: white;
+  outline: none;
+  font-family: inherit;
+  transition: border-color var(--transition);
+  box-sizing: border-box;
+  height: 40px;
+}
+
+.input:focus { 
+  border-color: var(--color-primary); 
+}
+
+.inputError { 
+  border-color: var(--color-danger) !important; 
+}
+
+.select {
+  width: 100%;
+  padding: 0 36px 0 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  color: var(--color-text);
+  background: white;
+  outline: none;
+  font-family: inherit;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748B' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  cursor: pointer;
+  transition: border-color var(--transition);
+  box-sizing: border-box;
+  height: 40px;
+}
+
+.select:focus { 
+  border-color: var(--color-primary); 
+}
+
+.errorMsg { 
+  font-size: 12px; 
+  color: var(--color-danger); 
+  margin-top: 4px; 
+}
+
+.passwordErrors { 
+  margin-top: 4px; 
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.discList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 180px;
+  overflow-y: auto;
+  padding: 4px 0;
+}
+
+.discItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  color: var(--color-text);
+}
+
+.discItem input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-border);
+}
+
+/* Стили для блока дополнительных данных */
+.extraBlock {
+  background: var(--color-primary-light);
+  padding: 16px;
+  border-radius: var(--radius-md);
+  margin-bottom: 20px;
+}
+
+.extraTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+}
+
+.courseDisabled {
+  background-color: #f3f4f6 !important;
+  color: #374151 !important;
+  cursor: default;
+  height: 40px;
+}
+
+.courseDisabled:focus {
+  border-color: var(--color-border) !important;
+  box-shadow: none !important;
+}
+
+.passwordWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.passwordWrapper .input {
+  flex: 1;
+  padding-right: 40px;
+}
+
+.eyeBtn {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition);
+}
+
+.eyeBtn:hover {
+  color: var(--color-primary);
+  background: var(--color-primary-light);
+}
+
+/* Кнопки в действиях одинаковой высоты */
+.actions button {
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ========= АДАПТИВНЫЕ БРЕЙКПОИНТЫ ========= */
+
+/* Ноутбук с разрешением от 1024 до 1280 пикселей */
+@media (max-width: 1280px) {
+  .card, .alertWrapper { 
+    max-width: 520px;
+    min-width: 260px;
+  }
+}
+
+/* Планшет с разрешением от 768 до 1024 пикселей */
+@media (max-width: 1024px) {
+  .card, .alertWrapper { 
+    max-width: 100%;
+    min-width: 280px;
+    width: 100%;
+  }
+}
+
+/* Мобильные устройства с разрешением до 768 пикселей */
+@media (max-width: 768px) {
+  .breadcrumb {
+    margin-bottom: 12px;
+    font-size: 13px;
+  }
+  
+  .breadcrumb svg {
+    width: 16px;
+    height: 16px;
+  }
+  
+  .title {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  
+  /* Адаптив для контейнера сообщений на мобилке */
+  .alertWrapper {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 12px;
+  }
+  
+  .alertSuccess, .alertError {
+    padding: 10px 12px;
+    font-size: 13px;
+    gap: 6px;
+  }
+  
+  .alertSuccess svg, .alertError svg {
+    width: 16px;
+    height: 16px;
+  }
+  
+  .card {
+    padding: 20px;
+    min-width: 0;
+    width: 100%;
+  }
+  
+  .grid2 {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .field {
+    margin-bottom: 14px;
+  }
+  
+  .fieldLabel {
+    font-size: 12px;
+  }
+  
+  .input, .select, .courseDisabled {
+    height: 38px;
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+  
+  .select {
+    padding: 0 32px 0 12px;
+    background-position: right 10px center;
+  }
+  
+  .extraBlock {
+    padding: 12px;
+    margin-bottom: 16px;
+  }
+  
+  .extraTitle {
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
+  
+  .discItem {
+    font-size: 13px;
+  }
+  
+  .actions {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 16px;
+  }
+  
+  .actions button {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .errorMsg {
+    font-size: 11px;
+  }
+  
+  .passwordWrapper .input {
+    padding-right: 36px;
+  }
+  
+  .eyeBtn {
+    width: 24px;
+    height: 24px;
+    right: 8px;
+  }
+  
+  .eyeBtn svg {
+    width: 14px;
+    height: 14px;
+  }
+}
+
+/* Очень узкие мобильные (до 480px) */
+@media (max-width: 480px) {
+  .card {
+    padding: 16px;
+  }
+  
+  .alertSuccess, .alertError {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+  
+  .alertSuccess svg, .alertError svg {
+    width: 14px;
+    height: 14px;
+  }
+  
+  .title {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+  
+  .input, .select, .courseDisabled {
+    height: 36px;
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+  
+  .field {
+    margin-bottom: 12px;
+  }
+  
+  .fieldLabel {
+    font-size: 11px;
+    margin-bottom: 4px;
+  }
+  
+  .extraBlock {
+    padding: 10px;
+  }
+  
+  .extraTitle {
+    font-size: 11px;
+  }
+  
+  .discItem {
+    font-size: 12px;
+    gap: 6px;
+  }
+  
+  .actions {
+    gap: 8px;
+    margin-top: 16px;
+    padding-top: 12px;
+  }
+}

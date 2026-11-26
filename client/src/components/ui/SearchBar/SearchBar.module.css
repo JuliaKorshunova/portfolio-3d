@@ -1,0 +1,51 @@
+.wrap {
+  position: relative;
+  width: 100%;
+}
+
+.icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-muted);
+  pointer-events: none;
+  display: flex;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 40px 10px 38px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  background: white;
+  outline: none;
+  font-family: inherit;
+  transition: border-color var(--transition);
+  color: var(--color-text);
+  box-sizing: border-box;
+  display: block;
+}
+.input:focus { border-color: var(--color-primary); }
+
+.clear {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  border-radius: 50%;
+  transition: all var(--transition);
+  line-height: 0;
+}
+.clear:hover {
+  color: var(--color-danger);
+  background: var(--color-danger-light);
+}

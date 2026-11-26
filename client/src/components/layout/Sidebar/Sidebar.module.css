@@ -1,0 +1,175 @@
+/* Sidebar — левое навигационное меню приложения */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: var(--sidebar-width);
+  height: 100vh;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  z-index: 200;
+  overflow-y: auto;
+  border-right: 1px solid var(--color-border);
+  transition: transform 0.25s ease;
+}
+
+/* Логотип — верхняя кликабельная зона (переход на главную) */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 20px;
+  height: var(--navbar-height);
+  cursor: pointer;
+  flex-shrink: 0;
+  margin-bottom: 8px;
+}
+
+/* Блок иконки логотипа */
+.logoIcon {
+  width:           36px;
+  height:          36px;
+  flex-shrink:     0;
+  display:         flex;
+  align-items:     center;
+  justify-content: center;
+  background:      var(--color-primary);
+  border-radius:   var(--radius-md);
+}
+
+.logoIcon svg {
+  width:  20px;
+  height: 20px;
+}
+
+/* Текст логотипа */
+.logoText {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text);
+  white-space: nowrap;
+  transition: color var(--transition);
+}
+
+/* Hover эффект логотипа */
+.logo:hover .logoText {
+  color: var(--color-primary);
+}
+
+/* Основная область навигации */
+.nav {
+  flex: 1;
+  padding: 16px 0;
+}
+
+/* Заголовок группы пунктов меню (например: "Мои курсы") */
+.sectionTitle {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-muted);
+  padding: 0 20px;
+  margin: 4px 0 8px;
+}
+
+/* Обычный пункт меню (админ-навигация) */
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  color: var(--color-text-muted);
+  font-size: 14px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+  border-left: 3px solid transparent;
+  font-family: inherit;
+  transition: all var(--transition);
+}
+
+/* Hover эффект пункта меню */
+.navItem:hover {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* Активный пункт меню (текущая страница) */
+.navItem.active {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  border-left-color: var(--color-primary);
+  font-weight: 500;
+}
+
+/* Пункт дисциплины/курса (студент и преподаватель) */
+.disciplineItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 20px;
+  color: var(--color-text-muted);
+  font-size: 13px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+  line-height: 1.4;
+  border-left: 3px solid transparent;
+  font-family: inherit;
+  transition: all var(--transition);
+}
+
+/* Hover эффект дисциплины */
+.disciplineItem:hover {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* Активная выбранная дисциплина */
+.disciplineItem.active {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  border-left-color: var(--color-primary);
+  font-weight: 500;
+}
+
+/* Иконка в пунктах меню */
+.navIcon {
+  font-size: 15px;
+  width: 18px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* Текст пункта меню */
+.navLabel {
+  flex: 1;
+}
+
+/* Планшет (до 1024px) */
+@media (max-width: 1024px) {
+  .logoText {
+    font-size: 14px;
+  }
+  .navItem,
+  .disciplineItem {
+    font-size: 13px;
+  }
+}
+
+/* Мобильный (до 768px) (sidebar скрыт по умолчанию, открывается через burger) */
+@media (max-width: 768px) {
+  .sidebar {
+    transform: translateX(-100%);
+    width: 260px;
+  }
+  .sidebar.open {
+    transform: translateX(0);
+  }
+}

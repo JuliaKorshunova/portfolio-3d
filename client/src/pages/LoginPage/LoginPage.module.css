@@ -1,0 +1,301 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #F8FAFF;
+}
+
+/* Верхняя панель навигации */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 48px;
+  height: var(--header-height, 60px);
+  background: white;
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Блок логотипа */
+.navLogo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+/* При наведении на логотип текст меняет цвет */
+.navLogo:hover .navLogoText { 
+  color: var(--color-primary); 
+}
+
+/* Иконка логотипа */
+.navLogoIcon {
+  width: 36px;
+  height: 36px;
+  background: var(--color-primary);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Текст логотипа */
+.navLogoText {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+  transition: color var(--transition);
+}
+
+/* Основной контент, центрирует карточку */
+.content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* Карточка формы входа */
+.card {
+  width: 380px;
+  min-width: 280px;
+  background: white;
+  border-radius: var(--radius-xl);
+  padding: 36px;
+  box-sizing: border-box;
+}
+
+/* Заголовок карточки */
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+/* Контейнер поля ввода */
+.field { 
+  margin-bottom: 16px; 
+}
+
+/* Строка с кнопкой Забыли пароль */
+.forgotRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 6px;
+}
+
+/* Кнопка Забыли пароль */
+.forgotLink {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--color-primary);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: opacity var(--transition);
+}
+
+/* При наведении появляется подчёркивание */
+.forgotLink:hover { 
+  text-decoration: underline; 
+  opacity: 0.8;
+}
+
+/* Кнопка входа */
+.submitBtn {
+  width: 100%;
+  margin-top: 12px;
+  height: 44px;
+}
+
+/* Стили для PasswordField (глаз) */
+.field :global(.password-wrapper) {
+  position: relative;
+  width: 100%;
+}
+
+.field :global(.password-input) {
+  width: 100%;
+  padding-right: 40px;
+}
+
+.field :global(.password-toggle) {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+  transition: color var(--transition);
+}
+
+.field :global(.password-toggle:hover) {
+  color: var(--color-primary);
+}
+
+.field :global(.password-toggle svg) {
+  width: 18px;
+  height: 18px;
+}
+
+/* Ноутбук с разрешением от 1024 до 1280 пикселей */
+@media (max-width: 1280px) {
+  .navbar {
+    padding: 0 40px;
+  }
+  
+  .navLogoIcon {
+    width: 34px;
+    height: 34px;
+  }
+  
+  .card {
+    width: 360px;
+    min-width: 260px;
+    padding: 32px;
+  }
+  
+  .submitBtn {
+    height: 42px;
+  }
+}
+
+/* Планшет с разрешением от 768 до 1024 пикселей */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 0 32px;
+  }
+  
+  .navLogoIcon {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .navLogoText {
+    font-size: 15px;
+  }
+  
+  .content {
+    padding: 32px 20px;
+  }
+  
+  .card {
+    width: 340px;
+    min-width: 260px;
+    padding: 28px;
+  }
+  
+  .title {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .submitBtn {
+    height: 40px;
+    font-size: 14px;
+  }
+}
+
+/* Мобильные устройства с разрешением до 768 пикселей */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 20px;
+    height: var(--header-height, 52px);
+  }
+  
+  .navLogoIcon {
+    width: 28px;
+    height: 28px;
+  }
+  
+  .navLogoIcon svg {
+    width: 16px;
+    height: 16px;
+  }
+  
+  .navLogoText {
+    font-size: 14px;
+  }
+  
+  .content {
+    padding: 24px 16px;
+  }
+  
+  .card {
+    width: 100%;
+    max-width: 320px;
+    min-width: 240px;
+    padding: 24px;
+  }
+  
+  .title {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .field {
+    margin-bottom: 14px;
+  }
+  
+  .forgotLink {
+    font-size: 12px;
+  }
+  
+  .submitBtn {
+    height: 40px;
+    font-size: 14px;
+  }
+  
+  .field :global(.password-toggle svg) {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+/* Очень узкие мобильные (до 480px) */
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0 16px;
+  }
+  
+  .card {
+    padding: 20px;
+  }
+  
+  .title {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+  
+  .field {
+    margin-bottom: 12px;
+  }
+  
+  .forgotLink {
+    font-size: 11px;
+  }
+  
+  .submitBtn {
+    height: 38px;
+    font-size: 13px;
+    margin-top: 8px;
+  }
+  
+  .field :global(.password-toggle svg) {
+    width: 14px;
+    height: 14px;
+  }
+}

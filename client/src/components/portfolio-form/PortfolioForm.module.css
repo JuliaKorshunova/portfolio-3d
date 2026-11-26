@@ -1,0 +1,241 @@
+.instructionLink {
+  display:         inline-flex;
+  align-items:     center;
+  gap:             6px;
+  font-size:       14px;
+  color:           var(--color-primary);
+  text-decoration: none;
+  margin-bottom:   20px;
+  width:           fit-content;
+}
+.instructionLink:hover { text-decoration: underline; }
+
+.back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  margin-bottom: 20px;
+  width: fit-content;
+  background: none;
+  border: none;
+  font-family: inherit;
+  padding: 0 12px;
+  height: 40px;
+  min-height: 40px;
+  border-radius: var(--radius-md);
+  transition: all var(--transition);
+}
+.back:hover {
+  color: var(--color-primary);
+  background: var(--color-bg);
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 28px;
+  color: var(--color-text);
+}
+
+/* Общий контейнер для уведомлений, чтобы они были одной ширины с формой */
+.alertWrapper {
+  max-width: 100%;
+  width: 100%;
+  margin-bottom: 16px;
+  box-sizing: border-box;
+}
+
+/* Стили для контента уведомления об успехе */
+.alertSuccess {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  background: #f0fdf4;
+  color: #065f46;
+  border: 1px solid #bbf7d0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Стили для контента уведомления об ошибке */
+.alertError {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  background: var(--color-danger-light);
+  color: var(--color-danger);
+  border: 1px solid #fecaca;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.left {
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.right {
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.cancelBtn {
+  padding: 0 24px;
+  background: white;
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background var(--transition);
+  height: 40px;
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.cancelBtn:hover {
+  background: var(--color-bg);
+}
+
+.submitBtn {
+  padding: 0 28px;
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background var(--transition);
+  height: 40px;
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.submitBtn:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+}
+.submitBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.back svg {
+  margin-right: 6px;
+}
+
+/* адаптив для ноутбука до 1280px */
+@media (max-width: 1280px) {
+  .layout {
+    gap: 20px;
+  }
+  
+  .left, .right {
+    padding: 20px;
+  }
+}
+
+/* адаптив для планшета до 1024px - формы друг под другом */
+@media (max-width: 1024px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .left, .right {
+    padding: 20px;
+  }
+  
+  .title {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+}
+
+/* адаптив для мобильного до 768px */
+@media (max-width: 768px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  
+  .left, .right {
+    padding: 16px;
+  }
+  
+  .title {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+  
+  .back {
+    font-size: 13px;
+    margin-bottom: 14px;
+    height: 40px;
+    min-height: 40px;
+  }
+  
+  .actions {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  
+  .actions button {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .cancelBtn, .submitBtn {
+    padding: 0 16px;
+    font-size: 13px;
+    height: 40px;
+    min-height: 40px;
+  }
+  
+  /* Адаптив для уведомлений на мобильных */
+  .alertSuccess, .alertError {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+  
+  .alertSuccess svg, .alertError svg {
+    width: 16px;
+    height: 16px;
+  }
+}
